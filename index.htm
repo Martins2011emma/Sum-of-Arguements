@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+ <body>
+    <p>Sum of arguements and Math objects.</p>
+    <p id="demo"></p>
+    <script>
+        function sum() {
+            var total = 0;
+            for (var i = 0; i < arguments.length; i++) {
+                sum += arguments[i];
+            }
+            return sum;
+        }
+
+        var result = sum(1, 2, 3, 4, 5);
+        document.getElementById("demo").innerHTML = "The sum is: " + result;
+
+      var value = Math.sin(45);
+document.write("The Sin 45 is: " + value + "<br>");
+ var value = Math.cos(45);
+ document.write("The Cos 45 is: " + value + "<br>");
+ var value = Math.tan(45);
+    document.write("The Tan 45 is: " + value + "<br>");
+      
+    </script>
+ </body>
+</html>
